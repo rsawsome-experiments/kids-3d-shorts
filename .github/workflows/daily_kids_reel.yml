@@ -26,6 +26,8 @@ jobs:
           pip install --no-cache-dir edge-tts moviepy imageio-ffmpeg pillow numpy
 
       - name: Generate daily 30-35s Kids 3D Reel
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python -u run_daily.py
 
