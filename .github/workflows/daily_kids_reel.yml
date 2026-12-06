@@ -1,0 +1,47 @@
+name: Daily 4PM IST Kids 3D Reel
+
+on:
+  schedule:
+    # 10:30 UTC = 16:00 (4:00 PM) IST every day (runs in the cloud even when your PC is off)
+    - cron: "30 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-kids-reel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install free dependencies
+        run: |
+          pip install --no-cache-dir edge-tts moviepy imageio-ffmpeg pillow numpy
+
+      - name: Generate daily 30-35s Kids 3D Reel
+        run: |
+          python -u run_daily.py
+
+      - name: Upload episode artifact (MP4 + metadata)
+        uses: actions/upload-artifact@v4
+        with:
+          name: kids-reel-${{ github.run_number }}
+          path: |
+            ep*/
+            output/daily_stats.json
+            output/daily_topics.json
+
+      - name: Save episode, history & stats for Web Dashboard
+        run: |
+          git config user.name "YT-Automation-Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add ep*/ output/history.json output/daily_stats.json output/daily_topics.json
+          git commit -m "Daily Kids Reel #${{ github.run_number }}" || exit 0
+          git push

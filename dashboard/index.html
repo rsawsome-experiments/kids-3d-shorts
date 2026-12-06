@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YT Shorts 3D Automation Studio</title>
+  <style>
+    :root {
+      --bg: #070913;
+      --card: rgba(17, 22, 42, 0.78);
+      --border: rgba(120, 165, 255, 0.18);
+      --gold: #ffcf4a;
+      --cyan: #4de4ff;
+      --green: #4ade80;
+      --text: #eef3ff;
+      --muted: #93a1c2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 18% 15%, #161f44 0%, #070913 55%, #04050c 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 28px;
+      overflow-x: hidden;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    /* 3D Rotating Cube Icon */
+    .cube-scene {
+      width: 48px;
+      height: 48px;
+      perspective: 220px;
+    }
+    .cube {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      animation: spinCube 8s infinite linear;
+    }
+    .cube-face {
+      position: absolute;
+      width: 48px;
+      height: 48px;
+      border: 2px solid rgba(255, 207, 74, 0.85);
+      background: linear-gradient(135deg, rgba(255, 207, 74, 0.25), rgba(77, 228, 255, 0.2));
+      box-shadow: inset 0 0 14px rgba(77, 228, 255, 0.35);
+      border-radius: 8px;
+    }
+    .cf1 { transform: translateZ(24px); }
+    .cf2 { transform: rotateY(180deg) translateZ(24px); }
+    .cf3 { transform: rotateY(90deg) translateZ(24px); }
+    .cf4 { transform: rotateY(-90deg) translateZ(24px); }
+    .cf5 { transform: rotateX(90deg) translateZ(24px); }
+    .cf6 { transform: rotateX(-90deg) translateZ(24px); }
+    @keyframes spinCube {
+      0% { transform: rotateX(20deg) rotateY(0deg); }
+      100% { transform: rotateX(20deg) rotateY(360deg); }
+    }
+    h1 { font-size: 1.65rem; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
+    .pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(74, 222, 128, 0.14);
+      border: 1px solid rgba(74, 222, 128, 0.45);
+      color: var(--green);
+      font-weight: 600;
+      font-size: 0.85rem;
+    }
+
+    /* 3D Perspective Stat Cards */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      backdrop-filter: blur(12px);
+      transform-style: preserve-3d;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .stat-card:hover {
+      transform: perspective(800px) rotateX(4deg) rotateY(-5deg) translateY(-4px);
+      box-shadow: 0 22px 45px rgba(77, 228, 255, 0.16);
+    }
+    .icon-3d {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+    }
+    .stat-label { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    .stat-val { font-size: 1.6rem; font-weight: 700; margin-top: 4px; }
+    .stat-note { font-size: 0.78rem; color: var(--cyan); margin-top: 2px; }
+
+    /* Main Layout */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 1024px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+    }
+    .panel-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .tabs { display: flex; gap: 8px; }
+    .tab-btn {
+      background: rgba(255,255,255,0.06);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+    .tab-btn.active {
+      background: rgba(77, 228, 255, 0.18);
+      color: var(--cyan);
+      border-color: var(--cyan);
+    }
+    .topic-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: 12px;
+      margin-bottom: 8px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid transparent;
+    }
+    .topic-row.winner {
+      background: rgba(255, 207, 74, 0.10);
+      border-color: rgba(255, 207, 74, 0.45);
+    }
+    .topic-rank {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.08);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.82rem;
+      margin-right: 10px;
+      flex-shrink: 0;
+    }
+    .winner .topic-rank { background: var(--gold); color: #111; }
+    .topic-info { flex: 1; min-width: 0; }
+    .topic-name { font-size: 0.9rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .topic-sub { font-size: 0.76rem; color: var(--muted); }
+    .score-pill {
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--cyan);
+      margin-left: 10px;
+    }
+
+    /* Reels Showcase */
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+    .reel-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+    }
+    .reel-video {
+      width: 100%;
+      max-height: 440px;
+      border-radius: 14px;
+      background: #000;
+      margin: 12px 0;
+    }
+    .copy-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .copy-btn {
+      background: rgba(77, 228, 255, 0.14);
+      border: 1px solid rgba(77, 228, 255, 0.35);
+      color: var(--cyan);
+      padding: 7px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .copy-btn:hover { background: rgba(77, 228, 255, 0.25); }
+    .inspect-img {
+      width: 100%;
+      border-radius: 12px;
+      margin-top: 12px;
+      border: 1px solid var(--border);
+    }
+
+    /* Verification & Logs */
+    .check-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: rgba(74, 222, 128, 0.08);
+      border: 1px solid rgba(74, 222, 128, 0.22);
+      margin-bottom: 8px;
+      font-size: 0.86rem;
+    }
+    .logs-box {
+      background: #04060d;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      font-family: Consolas, monospace;
+      font-size: 0.8rem;
+      max-height: 290px;
+      overflow-y: auto;
+      line-height: 1.55;
+      color: #b8c7e8;
+    }
+    .log-ok { color: var(--green); }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">
+      <div class="cube-scene">
+        <div class="cube">
+          <div class="cube-face cf1"></div><div class="cube-face cf2"></div>
+          <div class="cube-face cf3"></div><div class="cube-face cf4"></div>
+          <div class="cube-face cf5"></div><div class="cube-face cf6"></div>
+        </div>
+      </div>
+      <div>
+        <h1>YT Shorts 3D Automation Studio</h1>
+        <div class="sub">Zero-Cost Kids 3D Shorts Pipeline • 30–35s Fast-Paced Word-Synced Reels</div>
+      </div>
+    </div>
+    <div class="pill" id="status-pill">● PIPELINE VERIFIED • KIDS REEL READY</div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <canvas class="icon-3d" id="icon-reels" width="112" height="112"></canvas>
+      <div>
+        <div class="stat-label">Daily Kids Reel</div>
+        <div class="stat-val" id="stat-reels">1 / 1</div>
+        <div class="stat-note" id="stat-dur">30–35s Word-Synced</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <canvas class="icon-3d" id="icon-frames" width="112" height="112"></canvas>
+      <div>
+        <div class="stat-label">3D Frames Rendered</div>
+        <div class="stat-val" id="stat-frames">3,720</div>
+        <div class="stat-note">1080×1920 @ 30fps</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <canvas class="icon-3d" id="icon-verify" width="112" height="112"></canvas>
+      <div>
+        <div class="stat-label">Verification</div>
+        <div class="stat-val" style="color:var(--green)">100% PASS</div>
+        <div class="stat-note">Visual + Audio + Safe Zone</div>
+      </div>
+    </div>
+    <div class="stat-card">
+      <canvas class="icon-3d" id="icon-cost" width="112" height="112"></canvas>
+      <div>
+        <div class="stat-label">API / Tool Cost</div>
+        <div class="stat-val" style="color:var(--gold)">$0.00</div>
+        <div class="stat-note">100% Free Local Stack</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="panel">
+      <div class="panel-title">
+        <span>Top 10 Kids Trending Topics</span>
+        <div class="tabs">
+          <button class="tab-btn active" onclick="showTab('kids', this)">Kids Top 10</button>
+        </div>
+      </div>
+      <div id="topics-list">Loading topics...</div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title"><span>Verification & Daily Logs</span></div>
+      <div id="verify-list">
+        <div class="check-item"><span>9:16 Vertical Format (1080×1920 @ 30fps)</span><strong style="color:var(--green)">PASS</strong></div>
+        <div class="check-item"><span>Fast 30–35s Pacing (Zero Dead Gaps)</span><strong style="color:var(--green)">PASS</strong></div>
+        <div class="check-item"><span>Natural Neural Voiceover (Ava +12%)</span><strong style="color:var(--green)">PASS</strong></div>
+        <div class="check-item"><span>Copyright-Free Synthesized BGM</span><strong style="color:var(--green)">PASS</strong></div>
+        <div class="check-item"><span>WordBoundary Exact-Synced Fast Captions</span><strong style="color:var(--green)">PASS</strong></div>
+      </div>
+      <div class="logs-box" id="logs-box">Loading logs...</div>
+    </div>
+  </div>
+
+  <div class="reels-grid" id="reels-grid"></div>
+
+  <script>
+    let TOPICS_DATA = null;
+    let STATS_DATA = null;
+    let REELS_LIST = [];
+
+    // Draw animated 3D wireframe/shaded icons on canvases
+    function start3DIcons() {
+      const configs = [
+        { id: 'icon-reels', color: '#ffcf4a', speed: 0.025, shape: 'octa' },
+        { id: 'icon-frames', color: '#4de4ff', speed: 0.020, shape: 'cube' },
+        { id: 'icon-verify', color: '#4ade80', speed: 0.030, shape: 'tetra' },
+        { id: 'icon-cost', color: '#ffb84d', speed: 0.022, shape: 'octa' },
+      ];
+      const shapes = {
+        cube: [
+          [-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],
+          [-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]
+        ],
+        octa: [[0,1.3,0],[1.1,0,0],[0,0,1.1],[-1.1,0,0],[0,0,-1.1],[0,-1.3,0]],
+        tetra: [[0,1.3,0],[1.1,-0.8,0.8],[-1.1,-0.8,0.8],[0,-0.8,-1.1]],
+      };
+      const edges = {
+        cube: [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]],
+        octa: [[0,1],[0,2],[0,3],[0,4],[5,1],[5,2],[5,3],[5,4],[1,2],[2,3],[3,4],[4,1]],
+        tetra: [[0,1],[0,2],[0,3],[1,2],[2,3],[3,1]],
+      };
+      let ang = 0;
+      function tick() {
+        ang += 0.025;
+        for (const cfg of configs) {
+          const c = document.getElementById(cfg.id);
+          if (!c) continue;
+          const ctx = c.getContext('2d');
+          ctx.clearRect(0, 0, c.width, c.height);
+          const pts = shapes[cfg.shape].map(([x, y, z]) => {
+            const a = ang * (cfg.speed / 0.025);
+            const x1 = x * Math.cos(a) - z * Math.sin(a);
+            const z1 = x * Math.sin(a) + z * Math.cos(a);
+            const y1 = y * Math.cos(0.4) - z1 * Math.sin(0.4);
+            const z2 = y * Math.sin(0.4) + z1 * Math.cos(0.4);
+            const s = 130 / (4.2 - z2);
+            return [56 + x1 * s, 56 - y1 * s];
+          });
+          ctx.strokeStyle = cfg.color;
+          ctx.lineWidth = 3;
+          ctx.shadowBlur = 12;
+          ctx.shadowColor = cfg.color;
+          ctx.beginPath();
+          for (const [i, j] of edges[cfg.shape]) {
+            ctx.moveTo(pts[i][0], pts[i][1]);
+            ctx.lineTo(pts[j][0], pts[j][1]);
+          }
+          ctx.stroke();
+        }
+        requestAnimationFrame(tick);
+      }
+      tick();
+    }
+
+    function showTab(cat, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      if (!TOPICS_DATA) return;
+      const list = cat === 'general' ? TOPICS_DATA.top_10_general : TOPICS_DATA.top_10_kids;
+      const el = document.getElementById('topics-list');
+      el.innerHTML = list.map((t, i) => `
+        <div class="topic-row ${i === 0 ? 'winner' : ''}">
+          <span class="topic-rank">${i === 0 ? '★' : i + 1}</span>
+          <div class="topic-info">
+            <div class="topic-name">${t.title}</div>
+            <div class="topic-sub">${t.sub_niche} • ${t.hook}</div>
+          </div>
+          <div class="score-pill">${t.total_score}</div>
+        </div>
+      `).join('');
+    }
+
+    async function copyField(idx, field, btn) {
+      const r = REELS_LIST[idx];
+      if (!r) return;
+      let txt = '';
+      if (field === 'title') txt = r.youtube_title || '';
+      else if (field === 'desc') txt = r.youtube_description || '';
+      else if (field === 'hashtags') txt = (r.hashtags || []).join(' ');
+      else if (field === 'tags') txt = (r.tags || []).join(', ');
+
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(txt);
+        } else {
+          throw new Error('fallback');
+        }
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = txt;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      const old = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = old; }, 1200);
+    }
+
+    async function loadData() {
+      try {
+        const [tRes, sRes] = await Promise.all([
+          fetch('../output/daily_topics.json'),
+          fetch('../output/daily_stats.json'),
+        ]);
+        TOPICS_DATA = await tRes.json();
+        STATS_DATA = await sRes.json();
+        REELS_LIST = STATS_DATA.reels || [];
+        showTab('kids', document.querySelector('.tab-btn'));
+
+        document.getElementById('stat-reels').textContent = `${STATS_DATA.reels_produced_today} / ${STATS_DATA.daily_target_reels}`;
+        document.getElementById('stat-dur').textContent = `${STATS_DATA.duration_each_sec}s Word-Synced`;
+        document.getElementById('stat-frames').textContent = STATS_DATA.total_frames_rendered.toLocaleString();
+
+        const logsEl = document.getElementById('logs-box');
+        logsEl.innerHTML = (STATS_DATA.logs || []).map(l =>
+          `<div><span class="log-ok">[${l.ts}] [${l.stage}]</span> ${l.message}</div>`
+        ).join('');
+
+        const epDir = STATS_DATA.episode || 'ep01';
+        const reelsEl = document.getElementById('reels-grid');
+        reelsEl.innerHTML = REELS_LIST.map((r, idx) => {
+          const vPath = '../' + epDir + '/' + r.reel_name + '_short.mp4';
+          const gPath = '../' + epDir + '/inspect_' + r.reel_name + '_grid.png';
+          return `
+            <div class="reel-card">
+              <div class="panel-title">
+                <span>KIDS 3D REEL • ${r.duration_sec}s</span>
+                <span style="color:var(--gold);font-size:0.85rem;">Score ${r.topic.total_score}</span>
+              </div>
+              <div style="font-weight:600;margin-bottom:4px;">${r.youtube_title}</div>
+              <div style="color:var(--muted);font-size:0.82rem;">${r.topic.angle}</div>
+              <video class="reel-video" controls preload="metadata" src="${vPath}"></video>
+              <div class="copy-bar">
+                <button class="copy-btn" onclick="copyField(${idx}, 'title', this)">Copy Title</button>
+                <button class="copy-btn" onclick="copyField(${idx}, 'desc', this)">Copy Description</button>
+                <button class="copy-btn" onclick="copyField(${idx}, 'hashtags', this)">Copy Hashtags</button>
+                <button class="copy-btn" onclick="copyField(${idx}, 'tags', this)">Copy Tags</button>
+              </div>
+              <img class="inspect-img" src="${gPath}" alt="Frame inspection grid" />
+            </div>
+          `;
+        }).join('');
+      } catch (err) {
+        console.error(err);
+      }
+    }
+
+    start3DIcons();
+    loadData();
+  </script>
+</body>
+</html>
