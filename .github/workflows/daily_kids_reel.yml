@@ -34,7 +34,7 @@ jobs:
         with:
           name: kids-reel-${{ github.run_number }}
           path: |
-            ep*/
+            *-*-*-*/
             output/daily_stats.json
             output/daily_topics.json
 
@@ -42,6 +42,6 @@ jobs:
         run: |
           git config user.name "YT-Automation-Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add ep*/ output/history.json output/daily_stats.json output/daily_topics.json
+          git add -A
           git commit -m "Daily Kids Reel #${{ github.run_number }}" || exit 0
           git push

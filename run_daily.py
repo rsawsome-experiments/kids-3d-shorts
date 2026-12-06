@@ -1,8 +1,8 @@
 """Daily YouTube Shorts Automation Runner (Kids-Only 30-35s 3D Reels).
 
 1. Scores Top 10 Kids Trending Topics & automatically picks the next un-produced topic.
-2. Saves each episode in ep01/, ep02/, ... with a fresh MP4, title, description, hashtags & tags.
-3. Uses natural neural voiceover + WordBoundary exact-synced fast captions.
+2. Saves each new episode in a timestamped folder (dd-mm-yy-hh-mm-ss, IST).
+3. After rendering succeeds, removes previous day's episode folders & _build_ temp files to save space.
 4. Updates dashboard stats & logs.
 """
 
@@ -10,6 +10,8 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
+import shutil
 import sys
 import time
 from pathlib import Path
@@ -22,14 +24,31 @@ from pipeline.reel_builder import build_reel
 from pipeline.scenes_kids import get_script_for_topic, render_kids_frame
 from pipeline.topic_engine import select_daily_topics
 
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+TS_FOLDER_RE = re.compile(r"^\d{2}-\d{2}-\d{2}-\d{2}-\d{2}-\d{2}$")
+EP_FOLDER_RE = re.compile(r"^ep\d+$")
+
+
+def _cleanup_old_episodes(keep_folder_name: str) -> list[str]:
+    """Delete previous episode folders (epXX or dd-mm-yy-hh-mm-ss) except keep_folder_name."""
+    removed: list[str] = []
+    for item in ROOT.iterdir():
+        if not item.is_dir() or item.name == keep_folder_name:
+            continue
+        if EP_FOLDER_RE.match(item.name) or TS_FOLDER_RE.match(item.name):
+            shutil.rmtree(item, ignore_errors=True)
+            removed.append(item.name)
+    return removed
+
 
 def main() -> None:
     t_start = time.time()
     logs: list[dict] = []
+    now_ist = dt.datetime.now(IST)
 
     def log(stage: str, msg: str) -> None:
         entry = {
-            "ts": dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+            "ts": dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S"),
             "stage": stage,
             "status": "OK",
             "message": msg,
@@ -55,11 +74,12 @@ def main() -> None:
 
     kids_topic = candidates[0]
     ep_num = int(history.get("episode", 0)) + 1
-    ep_dir = ROOT / f"ep{ep_num:02d}"
-    log("TOPICS", f"Episode {ep_num:02d} selected: {kids_topic['title']} (score {kids_topic['total_score']})")
+    folder_name = now_ist.strftime("%d-%m-%y-%H-%M-%S")
+    ep_dir = ROOT / folder_name
+    log("TOPICS", f"Episode {ep_num:02d} ({folder_name}) selected: {kids_topic['title']} (score {kids_topic['total_score']})")
 
     script = get_script_for_topic(kids_topic)
-    log("REEL", f"Building fast-paced 3D Kids Reel in {ep_dir.name}/...")
+    log("REEL", f"Building fast-paced 3D Kids Reel in {folder_name}/...")
     kids_meta = build_reel(
         name=kids_topic["id"],
         scenes=script,
@@ -77,20 +97,34 @@ def main() -> None:
         f"{kids_meta['total_frames']} frames @ {kids_meta['fps']}fps)",
     )
 
+    # Remove _build_* temp audio folder inside new episode to keep repo small
+    for build_tmp in ep_dir.glob("_build_*"):
+        shutil.rmtree(build_tmp, ignore_errors=True)
+
+    # Delete previous day's episode folders now that the new reel succeeded
+    removed = _cleanup_old_episodes(keep_folder_name=folder_name)
+    if removed:
+        log("CLEANUP", f"Deleted previous episode folder(s): {', '.join(removed)}")
+
     # Record history
     used.add(kids_topic["id"])
-    history = {"used_ids": sorted(used), "episode": ep_num, "last_run": dt.date.today().isoformat()}
+    history = {
+        "used_ids": sorted(used),
+        "episode": ep_num,
+        "last_folder": folder_name,
+        "last_run": now_ist.strftime("%Y-%m-%d"),
+    }
     history_path.write_text(json.dumps(history, indent=2), encoding="utf-8")
 
     elapsed = round(time.time() - t_start, 2)
-    log("PIPELINE", f"Completed Episode {ep_num:02d} ({kids_meta['duration_sec']}s) in {elapsed}s.")
+    log("PIPELINE", f"Completed {folder_name}/ ({kids_meta['duration_sec']}s) in {elapsed}s.")
 
     stats = {
-        "last_run": dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "last_run": now_ist.strftime("%Y-%m-%d %H:%M:%S IST"),
         "elapsed_seconds": elapsed,
         "daily_target_reels": 1,
         "reels_produced_today": 1,
-        "episode": f"ep{ep_num:02d}",
+        "episode": folder_name,
         "total_frames_rendered": kids_meta["total_frames"],
         "resolution": "1080x1920",
         "fps": 30,
