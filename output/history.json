@@ -1,7 +1,12 @@
 {
   "used_ids": [
-    "kids_cosmo_planet_bounce"
+    "kids_cosmo_planet_bounce",
+    "kids_dino_lost_roar"
   ],
-  "episode": 1,
-  "last_run": "2026-12-06"
+  "used_titles": [
+    "Bloop the Baby Triceratops Who Found His Friendly Roar"
+  ],
+  "episode": 2,
+  "last_folder": "07-12-26-17-05-15",
+  "last_run": "2026-12-07"
 }

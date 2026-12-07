@@ -1,0 +1,95 @@
+{
+  "reel_name": "kids_dino_lost_roar",
+  "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/07-12-26-17-05-15/kids_dino_lost_roar_short.mp4",
+  "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/07-12-26-17-05-15/inspect_kids_dino_lost_roar_grid.png",
+  "duration_sec": 25.71,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "total_frames": 771,
+  "topic": {
+    "id": "kids_dino_lost_roar",
+    "category": "kids",
+    "sub_niche": "Kids Dinosaur Story",
+    "title": "Bloop the Baby Triceratops Who Found His Friendly Roar",
+    "hook": "Everyone in Dino Valley could roar loud, except little Bloop who only squeaked!",
+    "angle": "Heartwarming 3D dino adventure teaching kindness and confidence.",
+    "hook_score": 95,
+    "curiosity_score": 93,
+    "visual_3d_score": 95,
+    "retention_score": 95,
+    "rpm_score": 87,
+    "total_score": 93.76,
+    "hashtags": [
+      "#DinosaursForKids",
+      "#KidsStory",
+      "#3DKids",
+      "#Shorts",
+      "#YouTubeKids"
+    ],
+    "tags": [
+      "Baby Dinosaur",
+      "Kids Moral Story",
+      "Triceratops",
+      "Kids Shorts"
+    ]
+  },
+  "youtube_title": "Bloop the Baby Triceratops Who Found His Friendly Roar #Shorts",
+  "youtube_description": "Everyone in Dino Valley could roar loud, except little Bloop who only squeaked!\n\nHeartwarming 3D dino adventure teaching kindness and confidence.\n\n#DinosaursForKids #KidsStory #3DKids #Shorts #YouTubeKids",
+  "hashtags": [
+    "#DinosaursForKids",
+    "#KidsStory",
+    "#3DKids",
+    "#Shorts",
+    "#YouTubeKids"
+  ],
+  "tags": [
+    "Baby Dinosaur",
+    "Kids Moral Story",
+    "Triceratops",
+    "Kids Shorts"
+  ],
+  "script": [
+    {
+      "scene": 1,
+      "narration": "Everyone in Dino Valley could roar loud, except little Bloop who only squeaked!",
+      "badge": "BLOOP THE BABY TRICERA",
+      "world": "space",
+      "motion": "bounce"
+    },
+    {
+      "scene": 2,
+      "narration": "Let's zoom in and explore kids dinosaur story in awesome 3D!",
+      "badge": "LET'S EXPLORE!",
+      "world": "nature",
+      "motion": "orbit"
+    },
+    {
+      "scene": 3,
+      "narration": "Heartwarming 3D dino adventure teaching kindness and confidence.",
+      "badge": "AMAZING FACT",
+      "world": "rainbow",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 4,
+      "narration": "Every tiny detail works together like magic in our big bright world!",
+      "badge": "HOW IT WORKS",
+      "world": "ocean",
+      "motion": "orbit"
+    },
+    {
+      "scene": 5,
+      "narration": "Now you know the cool secret behind this amazing wonder!",
+      "badge": "NOW YOU KNOW!",
+      "world": "robot",
+      "motion": "bounce"
+    },
+    {
+      "scene": 6,
+      "narration": "Follow for a brand new 3D kids adventure every single day!",
+      "badge": "FOLLOW FOR MORE!",
+      "world": "space",
+      "motion": "zoom_in"
+    }
+  ]
+}
