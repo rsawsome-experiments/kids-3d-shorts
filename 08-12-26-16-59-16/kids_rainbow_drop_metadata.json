@@ -1,0 +1,91 @@
+{
+  "reel_name": "kids_rainbow_drop",
+  "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/08-12-26-16-59-16/kids_rainbow_drop_short.mp4",
+  "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/08-12-26-16-59-16/inspect_kids_rainbow_drop_grid.png",
+  "duration_sec": 24.39,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "total_frames": 732,
+  "topic": {
+    "id": "kids_rainbow_drop",
+    "category": "kids",
+    "sub_niche": "Kids Nature Magic",
+    "title": "How One Raindrop Paints a Giant Rainbow in the Sky",
+    "hook": "Ever wondered where a rainbow hides before the sun comes out?",
+    "angle": "A cheerful water droplet bounces through sunlight like a crystal prism.",
+    "hook_score": 94,
+    "curiosity_score": 94,
+    "visual_3d_score": 94,
+    "retention_score": 93,
+    "rpm_score": 86,
+    "total_score": 93.02,
+    "hashtags": [
+      "#Rainbow",
+      "#KidsScience",
+      "#NatureForKids",
+      "#Shorts"
+    ],
+    "tags": [
+      "How Rainbows Form",
+      "Kids Science",
+      "Colorful Animation"
+    ]
+  },
+  "youtube_title": "How One Raindrop Paints a Giant Rainbow in the Sky #Shorts",
+  "youtube_description": "Ever wondered where a rainbow hides before the sun comes out?\n\nA cheerful water droplet bounces through sunlight like a crystal prism.\n\n#Rainbow #KidsScience #NatureForKids #Shorts",
+  "hashtags": [
+    "#Rainbow",
+    "#KidsScience",
+    "#NatureForKids",
+    "#Shorts"
+  ],
+  "tags": [
+    "How Rainbows Form",
+    "Kids Science",
+    "Colorful Animation"
+  ],
+  "script": [
+    {
+      "scene": 1,
+      "narration": "Ever wondered where a rainbow hides before the sun comes out?",
+      "badge": "HOW ONE RAINDROP PAINT",
+      "world": "space",
+      "motion": "bounce"
+    },
+    {
+      "scene": 2,
+      "narration": "Let's zoom in and explore kids nature magic in awesome 3D!",
+      "badge": "LET'S EXPLORE!",
+      "world": "nature",
+      "motion": "orbit"
+    },
+    {
+      "scene": 3,
+      "narration": "A cheerful water droplet bounces through sunlight like a crystal prism.",
+      "badge": "AMAZING FACT",
+      "world": "rainbow",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 4,
+      "narration": "Every tiny detail works together like magic in our big bright world!",
+      "badge": "HOW IT WORKS",
+      "world": "ocean",
+      "motion": "orbit"
+    },
+    {
+      "scene": 5,
+      "narration": "Now you know the cool secret behind this amazing wonder!",
+      "badge": "NOW YOU KNOW!",
+      "world": "robot",
+      "motion": "bounce"
+    },
+    {
+      "scene": 6,
+      "narration": "Follow for a brand new 3D kids adventure every single day!",
+      "badge": "FOLLOW FOR MORE!",
+      "world": "space",
+      "motion": "zoom_in"
+    }
+  ]
+}

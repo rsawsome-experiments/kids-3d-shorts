@@ -1,83 +1,79 @@
 {
-  "last_run": "2026-12-07 17:05:15 IST",
-  "elapsed_seconds": 67.69,
+  "last_run": "2026-12-08 16:59:16 IST",
+  "elapsed_seconds": 57.68,
   "daily_target_reels": 1,
   "reels_produced_today": 1,
-  "episode": "07-12-26-17-05-15",
-  "total_frames_rendered": 771,
+  "episode": "08-12-26-16-59-16",
+  "total_frames_rendered": 732,
   "resolution": "1080x1920",
   "fps": 30,
-  "duration_each_sec": 25.71,
+  "duration_each_sec": 24.39,
   "cost_usd": 0.0,
   "reels": [
     {
-      "reel_name": "kids_dino_lost_roar",
-      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/07-12-26-17-05-15/kids_dino_lost_roar_short.mp4",
-      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/07-12-26-17-05-15/inspect_kids_dino_lost_roar_grid.png",
-      "duration_sec": 25.71,
+      "reel_name": "kids_rainbow_drop",
+      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/08-12-26-16-59-16/kids_rainbow_drop_short.mp4",
+      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/08-12-26-16-59-16/inspect_kids_rainbow_drop_grid.png",
+      "duration_sec": 24.39,
       "fps": 30,
       "resolution": "1080x1920",
-      "total_frames": 771,
+      "total_frames": 732,
       "topic": {
-        "id": "kids_dino_lost_roar",
+        "id": "kids_rainbow_drop",
         "category": "kids",
-        "sub_niche": "Kids Dinosaur Story",
-        "title": "Bloop the Baby Triceratops Who Found His Friendly Roar",
-        "hook": "Everyone in Dino Valley could roar loud, except little Bloop who only squeaked!",
-        "angle": "Heartwarming 3D dino adventure teaching kindness and confidence.",
-        "hook_score": 95,
-        "curiosity_score": 93,
-        "visual_3d_score": 95,
-        "retention_score": 95,
-        "rpm_score": 87,
-        "total_score": 93.76,
+        "sub_niche": "Kids Nature Magic",
+        "title": "How One Raindrop Paints a Giant Rainbow in the Sky",
+        "hook": "Ever wondered where a rainbow hides before the sun comes out?",
+        "angle": "A cheerful water droplet bounces through sunlight like a crystal prism.",
+        "hook_score": 94,
+        "curiosity_score": 94,
+        "visual_3d_score": 94,
+        "retention_score": 93,
+        "rpm_score": 86,
+        "total_score": 93.02,
         "hashtags": [
-          "#DinosaursForKids",
-          "#KidsStory",
-          "#3DKids",
-          "#Shorts",
-          "#YouTubeKids"
+          "#Rainbow",
+          "#KidsScience",
+          "#NatureForKids",
+          "#Shorts"
         ],
         "tags": [
-          "Baby Dinosaur",
-          "Kids Moral Story",
-          "Triceratops",
-          "Kids Shorts"
+          "How Rainbows Form",
+          "Kids Science",
+          "Colorful Animation"
         ]
       },
-      "youtube_title": "Bloop the Baby Triceratops Who Found His Friendly Roar #Shorts",
-      "youtube_description": "Everyone in Dino Valley could roar loud, except little Bloop who only squeaked!\n\nHeartwarming 3D dino adventure teaching kindness and confidence.\n\n#DinosaursForKids #KidsStory #3DKids #Shorts #YouTubeKids",
+      "youtube_title": "How One Raindrop Paints a Giant Rainbow in the Sky #Shorts",
+      "youtube_description": "Ever wondered where a rainbow hides before the sun comes out?\n\nA cheerful water droplet bounces through sunlight like a crystal prism.\n\n#Rainbow #KidsScience #NatureForKids #Shorts",
       "hashtags": [
-        "#DinosaursForKids",
-        "#KidsStory",
-        "#3DKids",
-        "#Shorts",
-        "#YouTubeKids"
+        "#Rainbow",
+        "#KidsScience",
+        "#NatureForKids",
+        "#Shorts"
       ],
       "tags": [
-        "Baby Dinosaur",
-        "Kids Moral Story",
-        "Triceratops",
-        "Kids Shorts"
+        "How Rainbows Form",
+        "Kids Science",
+        "Colorful Animation"
       ],
       "script": [
         {
           "scene": 1,
-          "narration": "Everyone in Dino Valley could roar loud, except little Bloop who only squeaked!",
-          "badge": "BLOOP THE BABY TRICERA",
+          "narration": "Ever wondered where a rainbow hides before the sun comes out?",
+          "badge": "HOW ONE RAINDROP PAINT",
           "world": "space",
           "motion": "bounce"
         },
         {
           "scene": 2,
-          "narration": "Let's zoom in and explore kids dinosaur story in awesome 3D!",
+          "narration": "Let's zoom in and explore kids nature magic in awesome 3D!",
           "badge": "LET'S EXPLORE!",
           "world": "nature",
           "motion": "orbit"
         },
         {
           "scene": 3,
-          "narration": "Heartwarming 3D dino adventure teaching kindness and confidence.",
+          "narration": "A cheerful water droplet bounces through sunlight like a crystal prism.",
           "badge": "AMAZING FACT",
           "world": "rainbow",
           "motion": "zoom_in"
@@ -108,46 +104,46 @@
   ],
   "logs": [
     {
-      "ts": "2026-12-07 17:05:15",
+      "ts": "2026-12-08 16:59:16",
       "stage": "AI_TOPICS",
       "status": "OK",
       "message": "Generating 10 unique Kids Trending ideas via Gemini AI Studio..."
     },
     {
-      "ts": "2026-12-07 17:05:15",
+      "ts": "2026-12-08 16:59:16",
       "stage": "TOPICS",
       "status": "OK",
       "message": "GEMINI_API_KEY not set or unavailable; using local Top 10 Kids fallback..."
     },
     {
-      "ts": "2026-12-07 17:05:15",
+      "ts": "2026-12-08 16:59:16",
       "stage": "TOPICS",
       "status": "OK",
-      "message": "Selected #1: Bloop the Baby Triceratops Who Found His Friendly Roar (score 93.76)"
+      "message": "Selected #1: How One Raindrop Paints a Giant Rainbow in the Sky (score 93.02)"
     },
     {
-      "ts": "2026-12-07 17:05:15",
+      "ts": "2026-12-08 16:59:16",
       "stage": "REEL",
       "status": "OK",
-      "message": "Building fast-paced 3D Kids Reel in 07-12-26-17-05-15/..."
+      "message": "Building fast-paced 3D Kids Reel in 08-12-26-16-59-16/..."
     },
     {
-      "ts": "2026-12-07 17:06:23",
+      "ts": "2026-12-08 17:00:13",
       "stage": "REEL",
       "status": "OK",
-      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/07-12-26-17-05-15/kids_dino_lost_roar_short.mp4 (25.71s, 771 frames @ 30fps)"
+      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/08-12-26-16-59-16/kids_rainbow_drop_short.mp4 (24.39s, 732 frames @ 30fps)"
     },
     {
-      "ts": "2026-12-07 17:06:23",
+      "ts": "2026-12-08 17:00:13",
       "stage": "CLEANUP",
       "status": "OK",
-      "message": "Deleted previous episode folder(s): ep01"
+      "message": "Deleted previous episode folder(s): 07-12-26-17-05-15"
     },
     {
-      "ts": "2026-12-07 17:06:23",
+      "ts": "2026-12-08 17:00:13",
       "stage": "PIPELINE",
       "status": "OK",
-      "message": "Completed 07-12-26-17-05-15/ (25.71s) in 67.69s."
+      "message": "Completed 08-12-26-16-59-16/ (24.39s) in 57.68s."
     }
   ]
 }
