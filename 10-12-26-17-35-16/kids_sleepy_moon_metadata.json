@@ -1,0 +1,91 @@
+{
+  "reel_name": "kids_sleepy_moon",
+  "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/10-12-26-17-35-16/kids_sleepy_moon_short.mp4",
+  "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/10-12-26-17-35-16/inspect_kids_sleepy_moon_grid.png",
+  "duration_sec": 24.98,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "total_frames": 749,
+  "topic": {
+    "id": "kids_sleepy_moon",
+    "category": "kids",
+    "sub_niche": "Kids Bedtime Wonder",
+    "title": "Why the Moon Changes Shape Every Night Like a Magic Cookie",
+    "hook": "Who keeps taking tiny bites out of the glowing moon every week?",
+    "angle": "Playful 3D moon phases story with smiling stars and Earth.",
+    "hook_score": 93,
+    "curiosity_score": 92,
+    "visual_3d_score": 93,
+    "retention_score": 92,
+    "rpm_score": 85,
+    "total_score": 91.8,
+    "hashtags": [
+      "#MoonPhases",
+      "#BedtimeFacts",
+      "#KidsSpace",
+      "#Shorts"
+    ],
+    "tags": [
+      "Moon Phases for Kids",
+      "Space Story",
+      "Kids Learning"
+    ]
+  },
+  "youtube_title": "Why the Moon Changes Shape Every Night Like a Magic Cookie #Shorts",
+  "youtube_description": "Who keeps taking tiny bites out of the glowing moon every week?\n\nPlayful 3D moon phases story with smiling stars and Earth.\n\n#MoonPhases #BedtimeFacts #KidsSpace #Shorts",
+  "hashtags": [
+    "#MoonPhases",
+    "#BedtimeFacts",
+    "#KidsSpace",
+    "#Shorts"
+  ],
+  "tags": [
+    "Moon Phases for Kids",
+    "Space Story",
+    "Kids Learning"
+  ],
+  "script": [
+    {
+      "scene": 1,
+      "narration": "Who keeps taking tiny bites out of the glowing moon every week?",
+      "badge": "WHY THE MOON CHANGES S",
+      "world": "space",
+      "motion": "bounce"
+    },
+    {
+      "scene": 2,
+      "narration": "Let's zoom in and explore kids bedtime wonder in awesome 3D!",
+      "badge": "LET'S EXPLORE!",
+      "world": "nature",
+      "motion": "orbit"
+    },
+    {
+      "scene": 3,
+      "narration": "Playful 3D moon phases story with smiling stars and Earth.",
+      "badge": "AMAZING FACT",
+      "world": "rainbow",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 4,
+      "narration": "Every tiny detail works together like magic in our big bright world!",
+      "badge": "HOW IT WORKS",
+      "world": "ocean",
+      "motion": "orbit"
+    },
+    {
+      "scene": 5,
+      "narration": "Now you know the cool secret behind this amazing wonder!",
+      "badge": "NOW YOU KNOW!",
+      "world": "robot",
+      "motion": "bounce"
+    },
+    {
+      "scene": 6,
+      "narration": "Follow for a brand new 3D kids adventure every single day!",
+      "badge": "FOLLOW FOR MORE!",
+      "world": "space",
+      "motion": "zoom_in"
+    }
+  ]
+}
