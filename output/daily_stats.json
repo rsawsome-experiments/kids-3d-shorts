@@ -1,79 +1,79 @@
 {
-  "last_run": "2026-12-10 17:35:16 IST",
-  "elapsed_seconds": 42.97,
+  "last_run": "2026-12-11 17:27:48 IST",
+  "elapsed_seconds": 70.57,
   "daily_target_reels": 1,
   "reels_produced_today": 1,
-  "episode": "10-12-26-17-35-16",
-  "total_frames_rendered": 749,
+  "episode": "11-12-26-17-27-48",
+  "total_frames_rendered": 736,
   "resolution": "1080x1920",
   "fps": 30,
-  "duration_each_sec": 24.98,
+  "duration_each_sec": 24.54,
   "cost_usd": 0.0,
   "reels": [
     {
-      "reel_name": "kids_sleepy_moon",
-      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/10-12-26-17-35-16/kids_sleepy_moon_short.mp4",
-      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/10-12-26-17-35-16/inspect_kids_sleepy_moon_grid.png",
-      "duration_sec": 24.98,
+      "reel_name": "kids_volcano_fizz",
+      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/11-12-26-17-27-48/kids_volcano_fizz_short.mp4",
+      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/11-12-26-17-27-48/inspect_kids_volcano_fizz_grid.png",
+      "duration_sec": 24.54,
       "fps": 30,
       "resolution": "1080x1920",
-      "total_frames": 749,
+      "total_frames": 736,
       "topic": {
-        "id": "kids_sleepy_moon",
+        "id": "kids_volcano_fizz",
         "category": "kids",
-        "sub_niche": "Kids Bedtime Wonder",
-        "title": "Why the Moon Changes Shape Every Night Like a Magic Cookie",
-        "hook": "Who keeps taking tiny bites out of the glowing moon every week?",
-        "angle": "Playful 3D moon phases story with smiling stars and Earth.",
-        "hook_score": 93,
+        "sub_niche": "Kids Science Fun",
+        "title": "Why Volcanoes Burp Like a Giant Bottle of Fizzy Soda",
+        "hook": "What happens when Earth shakes a giant underground soda bottle?",
+        "angle": "Kid-safe 3D volcano cross-section explaining magma bubbles playfully.",
+        "hook_score": 91,
         "curiosity_score": 92,
-        "visual_3d_score": 93,
-        "retention_score": 92,
-        "rpm_score": 85,
-        "total_score": 91.8,
+        "visual_3d_score": 91,
+        "retention_score": 89,
+        "rpm_score": 86,
+        "total_score": 90.36,
         "hashtags": [
-          "#MoonPhases",
-          "#BedtimeFacts",
-          "#KidsSpace",
+          "#VolcanoForKids",
+          "#KidsScience",
+          "#FunFacts",
           "#Shorts"
         ],
         "tags": [
-          "Moon Phases for Kids",
-          "Space Story",
-          "Kids Learning"
+          "Volcano Explained for Kids",
+          "Science Shorts",
+          "Kids"
         ]
       },
-      "youtube_title": "Why the Moon Changes Shape Every Night Like a Magic Cookie #Shorts",
-      "youtube_description": "Who keeps taking tiny bites out of the glowing moon every week?\n\nPlayful 3D moon phases story with smiling stars and Earth.\n\n#MoonPhases #BedtimeFacts #KidsSpace #Shorts",
+      "youtube_title": "Why Volcanoes Burp Like a Giant Bottle of Fizzy Soda #Shorts",
+      "youtube_description": "What happens when Earth shakes a giant underground soda bottle?\n\nKid-safe 3D volcano cross-section explaining magma bubbles playfully.\n\n#VolcanoForKids #KidsScience #FunFacts #Shorts",
       "hashtags": [
-        "#MoonPhases",
-        "#BedtimeFacts",
-        "#KidsSpace",
+        "#VolcanoForKids",
+        "#KidsScience",
+        "#FunFacts",
         "#Shorts"
       ],
       "tags": [
-        "Moon Phases for Kids",
-        "Space Story",
-        "Kids Learning"
+        "Volcano Explained for Kids",
+        "Science Shorts",
+        "Kids"
       ],
       "script": [
         {
           "scene": 1,
-          "narration": "Who keeps taking tiny bites out of the glowing moon every week?",
-          "badge": "WHY THE MOON CHANGES S",
+          "narration": "What happens when Earth shakes a giant underground soda bottle?",
+          "badge": "WHY VOLCANOES BURP LIK",
           "world": "space",
           "motion": "bounce"
         },
         {
           "scene": 2,
-          "narration": "Let's zoom in and explore kids bedtime wonder in awesome 3D!",
+          "narration": "Let's zoom in and explore kids science fun in awesome 3D!",
           "badge": "LET'S EXPLORE!",
           "world": "nature",
           "motion": "orbit"
         },
         {
           "scene": 3,
-          "narration": "Playful 3D moon phases story with smiling stars and Earth.",
+          "narration": "Kid-safe 3D volcano cross-section explaining magma bubbles playfully.",
           "badge": "AMAZING FACT",
           "world": "rainbow",
           "motion": "zoom_in"
@@ -104,46 +104,46 @@
   ],
   "logs": [
     {
-      "ts": "2026-12-10 17:35:16",
+      "ts": "2026-12-11 17:27:48",
       "stage": "AI_TOPICS",
       "status": "OK",
       "message": "Generating 10 unique Kids Trending ideas via Gemini AI Studio..."
     },
     {
-      "ts": "2026-12-10 17:35:16",
+      "ts": "2026-12-11 17:27:48",
       "stage": "TOPICS",
       "status": "OK",
       "message": "GEMINI_API_KEY not set or unavailable; using local Top 10 Kids fallback..."
     },
     {
-      "ts": "2026-12-10 17:35:16",
+      "ts": "2026-12-11 17:27:48",
       "stage": "TOPICS",
       "status": "OK",
-      "message": "Selected #1: Why the Moon Changes Shape Every Night Like a Magic Cookie (score 91.8)"
+      "message": "Selected #1: Why Volcanoes Burp Like a Giant Bottle of Fizzy Soda (score 90.36)"
     },
     {
-      "ts": "2026-12-10 17:35:16",
+      "ts": "2026-12-11 17:27:48",
       "stage": "REEL",
       "status": "OK",
-      "message": "Building fast-paced 3D Kids Reel in 10-12-26-17-35-16/..."
+      "message": "Building fast-paced 3D Kids Reel in 11-12-26-17-27-48/..."
     },
     {
-      "ts": "2026-12-10 17:35:59",
+      "ts": "2026-12-11 17:28:59",
       "stage": "REEL",
       "status": "OK",
-      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/10-12-26-17-35-16/kids_sleepy_moon_short.mp4 (24.98s, 749 frames @ 30fps)"
+      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/11-12-26-17-27-48/kids_volcano_fizz_short.mp4 (24.54s, 736 frames @ 30fps)"
     },
     {
-      "ts": "2026-12-10 17:35:59",
+      "ts": "2026-12-11 17:28:59",
       "stage": "CLEANUP",
       "status": "OK",
-      "message": "Deleted previous episode folder(s): 09-12-26-17-35-30"
+      "message": "Deleted previous episode folder(s): 10-12-26-17-35-16"
     },
     {
-      "ts": "2026-12-10 17:35:59",
+      "ts": "2026-12-11 17:28:59",
       "stage": "PIPELINE",
       "status": "OK",
-      "message": "Completed 10-12-26-17-35-16/ (24.98s) in 42.97s."
+      "message": "Completed 11-12-26-17-27-48/ (24.54s) in 70.57s."
     }
   ]
 }

@@ -1,0 +1,91 @@
+{
+  "reel_name": "kids_volcano_fizz",
+  "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/11-12-26-17-27-48/kids_volcano_fizz_short.mp4",
+  "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/11-12-26-17-27-48/inspect_kids_volcano_fizz_grid.png",
+  "duration_sec": 24.54,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "total_frames": 736,
+  "topic": {
+    "id": "kids_volcano_fizz",
+    "category": "kids",
+    "sub_niche": "Kids Science Fun",
+    "title": "Why Volcanoes Burp Like a Giant Bottle of Fizzy Soda",
+    "hook": "What happens when Earth shakes a giant underground soda bottle?",
+    "angle": "Kid-safe 3D volcano cross-section explaining magma bubbles playfully.",
+    "hook_score": 91,
+    "curiosity_score": 92,
+    "visual_3d_score": 91,
+    "retention_score": 89,
+    "rpm_score": 86,
+    "total_score": 90.36,
+    "hashtags": [
+      "#VolcanoForKids",
+      "#KidsScience",
+      "#FunFacts",
+      "#Shorts"
+    ],
+    "tags": [
+      "Volcano Explained for Kids",
+      "Science Shorts",
+      "Kids"
+    ]
+  },
+  "youtube_title": "Why Volcanoes Burp Like a Giant Bottle of Fizzy Soda #Shorts",
+  "youtube_description": "What happens when Earth shakes a giant underground soda bottle?\n\nKid-safe 3D volcano cross-section explaining magma bubbles playfully.\n\n#VolcanoForKids #KidsScience #FunFacts #Shorts",
+  "hashtags": [
+    "#VolcanoForKids",
+    "#KidsScience",
+    "#FunFacts",
+    "#Shorts"
+  ],
+  "tags": [
+    "Volcano Explained for Kids",
+    "Science Shorts",
+    "Kids"
+  ],
+  "script": [
+    {
+      "scene": 1,
+      "narration": "What happens when Earth shakes a giant underground soda bottle?",
+      "badge": "WHY VOLCANOES BURP LIK",
+      "world": "space",
+      "motion": "bounce"
+    },
+    {
+      "scene": 2,
+      "narration": "Let's zoom in and explore kids science fun in awesome 3D!",
+      "badge": "LET'S EXPLORE!",
+      "world": "nature",
+      "motion": "orbit"
+    },
+    {
+      "scene": 3,
+      "narration": "Kid-safe 3D volcano cross-section explaining magma bubbles playfully.",
+      "badge": "AMAZING FACT",
+      "world": "rainbow",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 4,
+      "narration": "Every tiny detail works together like magic in our big bright world!",
+      "badge": "HOW IT WORKS",
+      "world": "ocean",
+      "motion": "orbit"
+    },
+    {
+      "scene": 5,
+      "narration": "Now you know the cool secret behind this amazing wonder!",
+      "badge": "NOW YOU KNOW!",
+      "world": "robot",
+      "motion": "bounce"
+    },
+    {
+      "scene": 6,
+      "narration": "Follow for a brand new 3D kids adventure every single day!",
+      "badge": "FOLLOW FOR MORE!",
+      "world": "space",
+      "motion": "zoom_in"
+    }
+  ]
+}
