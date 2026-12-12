@@ -1,0 +1,91 @@
+{
+  "reel_name": "kids_bee_dance",
+  "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/12-12-26-17-07-22/kids_bee_dance_short.mp4",
+  "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/12-12-26-17-07-22/inspect_kids_bee_dance_grid.png",
+  "duration_sec": 24.19,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "total_frames": 726,
+  "topic": {
+    "id": "kids_bee_dance",
+    "category": "kids",
+    "sub_niche": "Kids Animal Facts",
+    "title": "Why Honeybees Do a Secret Wiggle Dance for Their Friends",
+    "hook": "Did you know bees talk to each other by doing a funny dance?",
+    "angle": "3D flower meadow where a cute bee maps out nectar with a waggle dance.",
+    "hook_score": 91,
+    "curiosity_score": 91,
+    "visual_3d_score": 90,
+    "retention_score": 90,
+    "rpm_score": 85,
+    "total_score": 90.0,
+    "hashtags": [
+      "#Honeybee",
+      "#AnimalFactsForKids",
+      "#KidsShorts",
+      "#Shorts"
+    ],
+    "tags": [
+      "Bee Waggle Dance",
+      "Kids Animal Facts",
+      "Nature Shorts"
+    ]
+  },
+  "youtube_title": "Why Honeybees Do a Secret Wiggle Dance for Their Friends #Shorts",
+  "youtube_description": "Did you know bees talk to each other by doing a funny dance?\n\n3D flower meadow where a cute bee maps out nectar with a waggle dance.\n\n#Honeybee #AnimalFactsForKids #KidsShorts #Shorts",
+  "hashtags": [
+    "#Honeybee",
+    "#AnimalFactsForKids",
+    "#KidsShorts",
+    "#Shorts"
+  ],
+  "tags": [
+    "Bee Waggle Dance",
+    "Kids Animal Facts",
+    "Nature Shorts"
+  ],
+  "script": [
+    {
+      "scene": 1,
+      "narration": "Did you know bees talk to each other by doing a funny dance?",
+      "badge": "WHY HONEYBEES DO A SEC",
+      "world": "space",
+      "motion": "bounce"
+    },
+    {
+      "scene": 2,
+      "narration": "Let's zoom in and explore kids animal facts in awesome 3D!",
+      "badge": "LET'S EXPLORE!",
+      "world": "nature",
+      "motion": "orbit"
+    },
+    {
+      "scene": 3,
+      "narration": "3D flower meadow where a cute bee maps out nectar with a waggle dance.",
+      "badge": "AMAZING FACT",
+      "world": "rainbow",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 4,
+      "narration": "Every tiny detail works together like magic in our big bright world!",
+      "badge": "HOW IT WORKS",
+      "world": "ocean",
+      "motion": "orbit"
+    },
+    {
+      "scene": 5,
+      "narration": "Now you know the cool secret behind this amazing wonder!",
+      "badge": "NOW YOU KNOW!",
+      "world": "robot",
+      "motion": "bounce"
+    },
+    {
+      "scene": 6,
+      "narration": "Follow for a brand new 3D kids adventure every single day!",
+      "badge": "FOLLOW FOR MORE!",
+      "world": "space",
+      "motion": "zoom_in"
+    }
+  ]
+}
