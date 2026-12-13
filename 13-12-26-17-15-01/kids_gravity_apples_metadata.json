@@ -1,0 +1,91 @@
+{
+  "reel_name": "kids_gravity_apples",
+  "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/13-12-26-17-15-01/kids_gravity_apples_short.mp4",
+  "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/13-12-26-17-15-01/inspect_kids_gravity_apples_grid.png",
+  "duration_sec": 25.04,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "total_frames": 751,
+  "topic": {
+    "id": "kids_gravity_apples",
+    "category": "kids",
+    "sub_niche": "Kids Science",
+    "title": "Why Don't People on the Bottom of Earth Fall Into Space?",
+    "hook": "If Earth is a giant round ball, why don't penguins slide right off?",
+    "angle": "Playful 3D Earth-magnet explanation of gravity pulling toward the center.",
+    "hook_score": 90,
+    "curiosity_score": 92,
+    "visual_3d_score": 91,
+    "retention_score": 89,
+    "rpm_score": 85,
+    "total_score": 89.98,
+    "hashtags": [
+      "#GravityForKids",
+      "#EarthFacts",
+      "#KidsLearning",
+      "#Shorts"
+    ],
+    "tags": [
+      "Gravity for Kids",
+      "Earth Facts",
+      "Kids Science"
+    ]
+  },
+  "youtube_title": "Why Don't People on the Bottom of Earth Fall Into Space? #Shorts",
+  "youtube_description": "If Earth is a giant round ball, why don't penguins slide right off?\n\nPlayful 3D Earth-magnet explanation of gravity pulling toward the center.\n\n#GravityForKids #EarthFacts #KidsLearning #Shorts",
+  "hashtags": [
+    "#GravityForKids",
+    "#EarthFacts",
+    "#KidsLearning",
+    "#Shorts"
+  ],
+  "tags": [
+    "Gravity for Kids",
+    "Earth Facts",
+    "Kids Science"
+  ],
+  "script": [
+    {
+      "scene": 1,
+      "narration": "If Earth is a giant round ball, why don't penguins slide right off?",
+      "badge": "WHY DON'T PEOPLE ON TH",
+      "world": "space",
+      "motion": "bounce"
+    },
+    {
+      "scene": 2,
+      "narration": "Let's zoom in and explore kids science in awesome 3D!",
+      "badge": "LET'S EXPLORE!",
+      "world": "nature",
+      "motion": "orbit"
+    },
+    {
+      "scene": 3,
+      "narration": "Playful 3D Earth-magnet explanation of gravity pulling toward the center.",
+      "badge": "AMAZING FACT",
+      "world": "rainbow",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 4,
+      "narration": "Every tiny detail works together like magic in our big bright world!",
+      "badge": "HOW IT WORKS",
+      "world": "ocean",
+      "motion": "orbit"
+    },
+    {
+      "scene": 5,
+      "narration": "Now you know the cool secret behind this amazing wonder!",
+      "badge": "NOW YOU KNOW!",
+      "world": "robot",
+      "motion": "bounce"
+    },
+    {
+      "scene": 6,
+      "narration": "Follow for a brand new 3D kids adventure every single day!",
+      "badge": "FOLLOW FOR MORE!",
+      "world": "space",
+      "motion": "zoom_in"
+    }
+  ]
+}
