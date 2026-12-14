@@ -1,79 +1,79 @@
 {
-  "last_run": "2026-12-13 17:15:01 IST",
-  "elapsed_seconds": 55.69,
+  "last_run": "2026-12-14 17:45:56 IST",
+  "elapsed_seconds": 78.44,
   "daily_target_reels": 1,
   "reels_produced_today": 1,
-  "episode": "13-12-26-17-15-01",
-  "total_frames_rendered": 751,
+  "episode": "14-12-26-17-45-56",
+  "total_frames_rendered": 778,
   "resolution": "1080x1920",
   "fps": 30,
-  "duration_each_sec": 25.04,
+  "duration_each_sec": 25.92,
   "cost_usd": 0.0,
   "reels": [
     {
-      "reel_name": "kids_gravity_apples",
-      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/13-12-26-17-15-01/kids_gravity_apples_short.mp4",
-      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/13-12-26-17-15-01/inspect_kids_gravity_apples_grid.png",
-      "duration_sec": 25.04,
+      "reel_name": "kids_robot_manners",
+      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/14-12-26-17-45-56/kids_robot_manners_short.mp4",
+      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/14-12-26-17-45-56/inspect_kids_robot_manners_grid.png",
+      "duration_sec": 25.92,
       "fps": 30,
       "resolution": "1080x1920",
-      "total_frames": 751,
+      "total_frames": 778,
       "topic": {
-        "id": "kids_gravity_apples",
+        "id": "kids_robot_manners",
         "category": "kids",
-        "sub_niche": "Kids Science",
-        "title": "Why Don't People on the Bottom of Earth Fall Into Space?",
-        "hook": "If Earth is a giant round ball, why don't penguins slide right off?",
-        "angle": "Playful 3D Earth-magnet explanation of gravity pulling toward the center.",
+        "sub_niche": "Kids Fun Robot",
+        "title": "Beep-Boop the Clumsy Robot Learns to Share Toys",
+        "hook": "Beep-Boop had 100 shiny gears, but zero friends until one rainy afternoon!",
+        "angle": "Colorful 3D toy-room adventure about sharing and teamwork.",
         "hook_score": 90,
-        "curiosity_score": 92,
-        "visual_3d_score": 91,
-        "retention_score": 89,
-        "rpm_score": 85,
-        "total_score": 89.98,
+        "curiosity_score": 89,
+        "visual_3d_score": 92,
+        "retention_score": 91,
+        "rpm_score": 84,
+        "total_score": 89.8,
         "hashtags": [
-          "#GravityForKids",
-          "#EarthFacts",
-          "#KidsLearning",
+          "#RobotStory",
+          "#KidsMoral",
+          "#3DCartoon",
           "#Shorts"
         ],
         "tags": [
-          "Gravity for Kids",
-          "Earth Facts",
-          "Kids Science"
+          "Robot Story for Kids",
+          "Sharing Story",
+          "Kids Animation"
         ]
       },
-      "youtube_title": "Why Don't People on the Bottom of Earth Fall Into Space? #Shorts",
-      "youtube_description": "If Earth is a giant round ball, why don't penguins slide right off?\n\nPlayful 3D Earth-magnet explanation of gravity pulling toward the center.\n\n#GravityForKids #EarthFacts #KidsLearning #Shorts",
+      "youtube_title": "Beep-Boop the Clumsy Robot Learns to Share Toys #Shorts",
+      "youtube_description": "Beep-Boop had 100 shiny gears, but zero friends until one rainy afternoon!\n\nColorful 3D toy-room adventure about sharing and teamwork.\n\n#RobotStory #KidsMoral #3DCartoon #Shorts",
       "hashtags": [
-        "#GravityForKids",
-        "#EarthFacts",
-        "#KidsLearning",
+        "#RobotStory",
+        "#KidsMoral",
+        "#3DCartoon",
         "#Shorts"
       ],
       "tags": [
-        "Gravity for Kids",
-        "Earth Facts",
-        "Kids Science"
+        "Robot Story for Kids",
+        "Sharing Story",
+        "Kids Animation"
       ],
       "script": [
         {
           "scene": 1,
-          "narration": "If Earth is a giant round ball, why don't penguins slide right off?",
-          "badge": "WHY DON'T PEOPLE ON TH",
+          "narration": "Beep-Boop had 100 shiny gears, but zero friends until one rainy afternoon!",
+          "badge": "BEEP-BOOP THE CLUMSY R",
           "world": "space",
           "motion": "bounce"
         },
         {
           "scene": 2,
-          "narration": "Let's zoom in and explore kids science in awesome 3D!",
+          "narration": "Let's zoom in and explore kids fun robot in awesome 3D!",
           "badge": "LET'S EXPLORE!",
           "world": "nature",
           "motion": "orbit"
         },
         {
           "scene": 3,
-          "narration": "Playful 3D Earth-magnet explanation of gravity pulling toward the center.",
+          "narration": "Colorful 3D toy-room adventure about sharing and teamwork.",
           "badge": "AMAZING FACT",
           "world": "rainbow",
           "motion": "zoom_in"
@@ -104,46 +104,46 @@
   ],
   "logs": [
     {
-      "ts": "2026-12-13 17:15:01",
+      "ts": "2026-12-14 17:45:56",
       "stage": "AI_TOPICS",
       "status": "OK",
       "message": "Generating 10 unique Kids Trending ideas via Gemini AI Studio..."
     },
     {
-      "ts": "2026-12-13 17:15:01",
+      "ts": "2026-12-14 17:45:56",
       "stage": "TOPICS",
       "status": "OK",
       "message": "GEMINI_API_KEY not set or unavailable; using local Top 10 Kids fallback..."
     },
     {
-      "ts": "2026-12-13 17:15:01",
+      "ts": "2026-12-14 17:45:56",
       "stage": "TOPICS",
       "status": "OK",
-      "message": "Selected #1: Why Don't People on the Bottom of Earth Fall Into Space? (score 89.98)"
+      "message": "Selected #1: Beep-Boop the Clumsy Robot Learns to Share Toys (score 89.8)"
     },
     {
-      "ts": "2026-12-13 17:15:01",
+      "ts": "2026-12-14 17:45:56",
       "stage": "REEL",
       "status": "OK",
-      "message": "Building fast-paced 3D Kids Reel in 13-12-26-17-15-01/..."
+      "message": "Building fast-paced 3D Kids Reel in 14-12-26-17-45-56/..."
     },
     {
-      "ts": "2026-12-13 17:15:56",
+      "ts": "2026-12-14 17:47:14",
       "stage": "REEL",
       "status": "OK",
-      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/13-12-26-17-15-01/kids_gravity_apples_short.mp4 (25.04s, 751 frames @ 30fps)"
+      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/14-12-26-17-45-56/kids_robot_manners_short.mp4 (25.92s, 778 frames @ 30fps)"
     },
     {
-      "ts": "2026-12-13 17:15:56",
+      "ts": "2026-12-14 17:47:14",
       "stage": "CLEANUP",
       "status": "OK",
-      "message": "Deleted previous episode folder(s): 12-12-26-17-07-22"
+      "message": "Deleted previous episode folder(s): 13-12-26-17-15-01"
     },
     {
-      "ts": "2026-12-13 17:15:56",
+      "ts": "2026-12-14 17:47:14",
       "stage": "PIPELINE",
       "status": "OK",
-      "message": "Completed 13-12-26-17-15-01/ (25.04s) in 55.69s."
+      "message": "Completed 14-12-26-17-45-56/ (25.92s) in 78.44s."
     }
   ]
 }
