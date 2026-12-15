@@ -1,0 +1,91 @@
+{
+  "reel_name": "kids_butterfly_wings",
+  "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/15-12-26-17-32-39/kids_butterfly_wings_short.mp4",
+  "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/15-12-26-17-32-39/inspect_kids_butterfly_wings_grid.png",
+  "duration_sec": 25.7,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "total_frames": 771,
+  "topic": {
+    "id": "kids_butterfly_wings",
+    "category": "kids",
+    "sub_niche": "Kids Nature",
+    "title": "The Tiny Caterpillar Who Dreamed of Touching the Clouds",
+    "hook": "Pip was the smallest caterpillar in the garden, until he took a cozy nap!",
+    "angle": "Colorful 3D metamorphosis story celebrating patience and growth.",
+    "hook_score": 89,
+    "curiosity_score": 88,
+    "visual_3d_score": 90,
+    "retention_score": 90,
+    "rpm_score": 84,
+    "total_score": 88.68,
+    "hashtags": [
+      "#Butterfly",
+      "#KidsStory",
+      "#NatureMagic",
+      "#Shorts"
+    ],
+    "tags": [
+      "Caterpillar to Butterfly",
+      "Kids Story",
+      "Nature"
+    ]
+  },
+  "youtube_title": "The Tiny Caterpillar Who Dreamed of Touching the Clouds #Shorts",
+  "youtube_description": "Pip was the smallest caterpillar in the garden, until he took a cozy nap!\n\nColorful 3D metamorphosis story celebrating patience and growth.\n\n#Butterfly #KidsStory #NatureMagic #Shorts",
+  "hashtags": [
+    "#Butterfly",
+    "#KidsStory",
+    "#NatureMagic",
+    "#Shorts"
+  ],
+  "tags": [
+    "Caterpillar to Butterfly",
+    "Kids Story",
+    "Nature"
+  ],
+  "script": [
+    {
+      "scene": 1,
+      "narration": "Pip was the smallest caterpillar in the garden, until he took a cozy nap!",
+      "badge": "THE TINY CATERPILLAR W",
+      "world": "space",
+      "motion": "bounce"
+    },
+    {
+      "scene": 2,
+      "narration": "Let's zoom in and explore kids nature in awesome 3D!",
+      "badge": "LET'S EXPLORE!",
+      "world": "nature",
+      "motion": "orbit"
+    },
+    {
+      "scene": 3,
+      "narration": "Colorful 3D metamorphosis story celebrating patience and growth.",
+      "badge": "AMAZING FACT",
+      "world": "rainbow",
+      "motion": "zoom_in"
+    },
+    {
+      "scene": 4,
+      "narration": "Every tiny detail works together like magic in our big bright world!",
+      "badge": "HOW IT WORKS",
+      "world": "ocean",
+      "motion": "orbit"
+    },
+    {
+      "scene": 5,
+      "narration": "Now you know the cool secret behind this amazing wonder!",
+      "badge": "NOW YOU KNOW!",
+      "world": "robot",
+      "motion": "bounce"
+    },
+    {
+      "scene": 6,
+      "narration": "Follow for a brand new 3D kids adventure every single day!",
+      "badge": "FOLLOW FOR MORE!",
+      "world": "space",
+      "motion": "zoom_in"
+    }
+  ]
+}
