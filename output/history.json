@@ -1,6 +1,7 @@
 {
   "used_ids": [
-    "kids_cosmo_planet_bounce"
+    "kids_cosmo_planet_bounce",
+    "kids_dino_lost_roar"
   ],
   "used_titles": [
     "Bloop the Baby Triceratops Who Found His Friendly Roar",
@@ -12,9 +13,10 @@
     "Why Don't People on the Bottom of Earth Fall Into Space?",
     "Beep-Boop the Clumsy Robot Learns to Share Toys",
     "The Tiny Caterpillar Who Dreamed of Touching the Clouds",
-    "Cosmo the Little Comet: Why Planets Don't Fall Down"
+    "Cosmo the Little Comet: Why Planets Don't Fall Down",
+    "Bloop the Baby Triceratops Who Found His Friendly Roar"
   ],
-  "episode": 11,
-  "last_folder": "16-12-26-16-49-55",
-  "last_run": "2026-12-16"
+  "episode": 12,
+  "last_folder": "17-12-26-16-42-21",
+  "last_run": "2026-12-17"
 }
