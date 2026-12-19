@@ -2,6 +2,7 @@
   "used_ids": [
     "kids_cosmo_planet_bounce",
     "kids_dino_lost_roar",
+    "kids_ocean_glow",
     "kids_rainbow_drop"
   ],
   "used_titles": [
@@ -16,9 +17,10 @@
     "The Tiny Caterpillar Who Dreamed of Touching the Clouds",
     "Cosmo the Little Comet: Why Planets Don't Fall Down",
     "Bloop the Baby Triceratops Who Found His Friendly Roar",
-    "How One Raindrop Paints a Giant Rainbow in the Sky"
+    "How One Raindrop Paints a Giant Rainbow in the Sky",
+    "Sparkle the Baby Octopus and the Glowing Deep-Sea Party"
   ],
-  "episode": 13,
-  "last_folder": "18-12-26-16-40-59",
-  "last_run": "2026-12-18"
+  "episode": 14,
+  "last_folder": "19-12-26-16-29-05",
+  "last_run": "2026-12-19"
 }
