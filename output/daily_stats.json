@@ -1,79 +1,79 @@
 {
-  "last_run": "2026-12-21 16:48:59 IST",
-  "elapsed_seconds": 64.27,
+  "last_run": "2026-12-22 16:43:23 IST",
+  "elapsed_seconds": 46.04,
   "daily_target_reels": 1,
   "reels_produced_today": 1,
-  "episode": "21-12-26-16-48-59",
-  "total_frames_rendered": 745,
+  "episode": "22-12-26-16-43-23",
+  "total_frames_rendered": 731,
   "resolution": "1080x1920",
   "fps": 30,
-  "duration_each_sec": 24.82,
+  "duration_each_sec": 24.36,
   "cost_usd": 0.0,
   "reels": [
     {
-      "reel_name": "kids_volcano_fizz",
-      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/21-12-26-16-48-59/kids_volcano_fizz_short.mp4",
-      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/21-12-26-16-48-59/inspect_kids_volcano_fizz_grid.png",
-      "duration_sec": 24.82,
+      "reel_name": "kids_bee_dance",
+      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/22-12-26-16-43-23/kids_bee_dance_short.mp4",
+      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/22-12-26-16-43-23/inspect_kids_bee_dance_grid.png",
+      "duration_sec": 24.36,
       "fps": 30,
       "resolution": "1080x1920",
-      "total_frames": 745,
+      "total_frames": 731,
       "topic": {
-        "id": "kids_volcano_fizz",
+        "id": "kids_bee_dance",
         "category": "kids",
-        "sub_niche": "Kids Science Fun",
-        "title": "Why Volcanoes Burp Like a Giant Bottle of Fizzy Soda",
-        "hook": "What happens when Earth shakes a giant underground soda bottle?",
-        "angle": "Kid-safe 3D volcano cross-section explaining magma bubbles playfully.",
+        "sub_niche": "Kids Animal Facts",
+        "title": "Why Honeybees Do a Secret Wiggle Dance for Their Friends",
+        "hook": "Did you know bees talk to each other by doing a funny dance?",
+        "angle": "3D flower meadow where a cute bee maps out nectar with a waggle dance.",
         "hook_score": 91,
-        "curiosity_score": 92,
-        "visual_3d_score": 91,
-        "retention_score": 89,
-        "rpm_score": 86,
-        "total_score": 90.36,
+        "curiosity_score": 91,
+        "visual_3d_score": 90,
+        "retention_score": 90,
+        "rpm_score": 85,
+        "total_score": 90.0,
         "hashtags": [
-          "#VolcanoForKids",
-          "#KidsScience",
-          "#FunFacts",
+          "#Honeybee",
+          "#AnimalFactsForKids",
+          "#KidsShorts",
           "#Shorts"
         ],
         "tags": [
-          "Volcano Explained for Kids",
-          "Science Shorts",
-          "Kids"
+          "Bee Waggle Dance",
+          "Kids Animal Facts",
+          "Nature Shorts"
         ]
       },
-      "youtube_title": "Why Volcanoes Burp Like a Giant Bottle of Fizzy Soda #Shorts",
-      "youtube_description": "What happens when Earth shakes a giant underground soda bottle?\n\nKid-safe 3D volcano cross-section explaining magma bubbles playfully.\n\n#VolcanoForKids #KidsScience #FunFacts #Shorts",
+      "youtube_title": "Why Honeybees Do a Secret Wiggle Dance for Their Friends #Shorts",
+      "youtube_description": "Did you know bees talk to each other by doing a funny dance?\n\n3D flower meadow where a cute bee maps out nectar with a waggle dance.\n\n#Honeybee #AnimalFactsForKids #KidsShorts #Shorts",
       "hashtags": [
-        "#VolcanoForKids",
-        "#KidsScience",
-        "#FunFacts",
+        "#Honeybee",
+        "#AnimalFactsForKids",
+        "#KidsShorts",
         "#Shorts"
       ],
       "tags": [
-        "Volcano Explained for Kids",
-        "Science Shorts",
-        "Kids"
+        "Bee Waggle Dance",
+        "Kids Animal Facts",
+        "Nature Shorts"
       ],
       "script": [
         {
           "scene": 1,
-          "narration": "What happens when Earth shakes a giant underground soda bottle?",
-          "badge": "WHY VOLCANOES BURP LIK",
+          "narration": "Did you know bees talk to each other by doing a funny dance?",
+          "badge": "WHY HONEYBEES DO A SEC",
           "world": "space",
           "motion": "bounce"
         },
         {
           "scene": 2,
-          "narration": "Let's zoom in and explore kids science fun in awesome 3D!",
+          "narration": "Let's zoom in and explore kids animal facts in awesome 3D!",
           "badge": "LET'S EXPLORE!",
           "world": "nature",
           "motion": "orbit"
         },
         {
           "scene": 3,
-          "narration": "Kid-safe 3D volcano cross-section explaining magma bubbles playfully.",
+          "narration": "3D flower meadow where a cute bee maps out nectar with a waggle dance.",
           "badge": "AMAZING FACT",
           "world": "rainbow",
           "motion": "zoom_in"
@@ -104,46 +104,46 @@
   ],
   "logs": [
     {
-      "ts": "2026-12-21 16:48:59",
+      "ts": "2026-12-22 16:43:23",
       "stage": "AI_TOPICS",
       "status": "OK",
       "message": "Generating 10 unique Kids Trending ideas via Gemini AI Studio..."
     },
     {
-      "ts": "2026-12-21 16:48:59",
+      "ts": "2026-12-22 16:43:23",
       "stage": "TOPICS",
       "status": "OK",
       "message": "GEMINI_API_KEY not set or unavailable; using local Top 10 Kids fallback..."
     },
     {
-      "ts": "2026-12-21 16:48:59",
+      "ts": "2026-12-22 16:43:23",
       "stage": "TOPICS",
       "status": "OK",
-      "message": "Selected #1: Why Volcanoes Burp Like a Giant Bottle of Fizzy Soda (score 90.36)"
+      "message": "Selected #1: Why Honeybees Do a Secret Wiggle Dance for Their Friends (score 90.0)"
     },
     {
-      "ts": "2026-12-21 16:48:59",
+      "ts": "2026-12-22 16:43:23",
       "stage": "REEL",
       "status": "OK",
-      "message": "Building fast-paced 3D Kids Reel in 21-12-26-16-48-59/..."
+      "message": "Building fast-paced 3D Kids Reel in 22-12-26-16-43-23/..."
     },
     {
-      "ts": "2026-12-21 16:50:03",
+      "ts": "2026-12-22 16:44:09",
       "stage": "REEL",
       "status": "OK",
-      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/21-12-26-16-48-59/kids_volcano_fizz_short.mp4 (24.82s, 745 frames @ 30fps)"
+      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/22-12-26-16-43-23/kids_bee_dance_short.mp4 (24.36s, 731 frames @ 30fps)"
     },
     {
-      "ts": "2026-12-21 16:50:03",
+      "ts": "2026-12-22 16:44:09",
       "stage": "CLEANUP",
       "status": "OK",
-      "message": "Deleted previous episode folder(s): 20-12-26-16-29-42"
+      "message": "Deleted previous episode folder(s): 21-12-26-16-48-59"
     },
     {
-      "ts": "2026-12-21 16:50:03",
+      "ts": "2026-12-22 16:44:09",
       "stage": "PIPELINE",
       "status": "OK",
-      "message": "Completed 21-12-26-16-48-59/ (24.82s) in 64.27s."
+      "message": "Completed 22-12-26-16-43-23/ (24.36s) in 46.04s."
     }
   ]
 }
