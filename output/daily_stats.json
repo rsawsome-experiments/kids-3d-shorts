@@ -1,101 +1,125 @@
 {
-  "last_run": "2026-12-25 16:41:30 IST",
-  "elapsed_seconds": 64.15,
+  "last_run": "2026-12-26 16:30:23 IST",
+  "elapsed_seconds": 60.6,
   "daily_target_reels": 1,
   "reels_produced_today": 1,
-  "episode": "25-12-26-16-41-30",
-  "total_frames_rendered": 771,
+  "episode": "26-12-26-16-30-23",
+  "total_frames_rendered": 814,
   "resolution": "1080x1920",
   "fps": 30,
-  "duration_each_sec": 25.7,
+  "duration_each_sec": 27.12,
   "cost_usd": 0.0,
   "reels": [
     {
-      "reel_name": "kids_butterfly_wings",
-      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/25-12-26-16-41-30/kids_butterfly_wings_short.mp4",
-      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/25-12-26-16-41-30/inspect_kids_butterfly_wings_grid.png",
-      "duration_sec": 25.7,
+      "reel_name": "kids_cosmo_planet_bounce",
+      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/26-12-26-16-30-23/kids_cosmo_planet_bounce_short.mp4",
+      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/26-12-26-16-30-23/inspect_kids_cosmo_planet_bounce_grid.png",
+      "duration_sec": 27.12,
       "fps": 30,
       "resolution": "1080x1920",
-      "total_frames": 771,
+      "total_frames": 814,
       "topic": {
-        "id": "kids_butterfly_wings",
+        "id": "kids_cosmo_planet_bounce",
         "category": "kids",
-        "sub_niche": "Kids Nature",
-        "title": "The Tiny Caterpillar Who Dreamed of Touching the Clouds",
-        "hook": "Pip was the smallest caterpillar in the garden, until he took a cozy nap!",
-        "angle": "Colorful 3D metamorphosis story celebrating patience and growth.",
-        "hook_score": 89,
-        "curiosity_score": 88,
-        "visual_3d_score": 90,
-        "retention_score": 90,
-        "rpm_score": 84,
-        "total_score": 88.68,
+        "sub_niche": "Kids 3D Space Adventure",
+        "title": "Cosmo the Little Comet: Why Planets Don't Fall Down",
+        "hook": "Meet Cosmo, a tiny glowing comet who wondered why planets float in space!",
+        "angle": "Playful 3D space adventure where Cosmo visits bouncy Moon, ringed Saturn, and sunny Earth to learn gravity.",
+        "hook_score": 97,
+        "curiosity_score": 96,
+        "visual_3d_score": 99,
+        "retention_score": 97,
+        "rpm_score": 89,
+        "total_score": 96.42,
         "hashtags": [
-          "#Butterfly",
-          "#KidsStory",
-          "#NatureMagic",
-          "#Shorts"
+          "#KidsLearning",
+          "#SpaceForKids",
+          "#3DAnimation",
+          "#KidsShorts",
+          "#SolarSystem",
+          "#FunScience",
+          "#BedtimeStory",
+          "#YouTubeKids",
+          "#Shorts",
+          "#AnimatedStory",
+          "#PreschoolLearning",
+          "#Cute3D"
         ],
         "tags": [
-          "Caterpillar to Butterfly",
-          "Kids Story",
-          "Nature"
+          "Space for Kids",
+          "Solar System Story",
+          "Kids 3D Animation",
+          "Cosmo the Comet",
+          "Why Planets Float",
+          "Kids Science Shorts",
+          "Children Entertainment"
         ]
       },
-      "youtube_title": "The Tiny Caterpillar Who Dreamed of Touching the Clouds #Shorts",
-      "youtube_description": "Pip was the smallest caterpillar in the garden, until he took a cozy nap!\n\nColorful 3D metamorphosis story celebrating patience and growth.\n\n#Butterfly #KidsStory #NatureMagic #Shorts",
+      "youtube_title": "Cosmo the Little Comet: Why Planets Don't Fall Down #Shorts",
+      "youtube_description": "Meet Cosmo, a tiny glowing comet who wondered why planets float in space!\n\nPlayful 3D space adventure where Cosmo visits bouncy Moon, ringed Saturn, and sunny Earth to learn gravity.\n\n#KidsLearning #SpaceForKids #3DAnimation #KidsShorts #SolarSystem #FunScience #BedtimeStory #YouTubeKids #Shorts #AnimatedStory #PreschoolLearning #Cute3D",
       "hashtags": [
-        "#Butterfly",
-        "#KidsStory",
-        "#NatureMagic",
-        "#Shorts"
+        "#KidsLearning",
+        "#SpaceForKids",
+        "#3DAnimation",
+        "#KidsShorts",
+        "#SolarSystem",
+        "#FunScience",
+        "#BedtimeStory",
+        "#YouTubeKids",
+        "#Shorts",
+        "#AnimatedStory",
+        "#PreschoolLearning",
+        "#Cute3D"
       ],
       "tags": [
-        "Caterpillar to Butterfly",
-        "Kids Story",
-        "Nature"
+        "Space for Kids",
+        "Solar System Story",
+        "Kids 3D Animation",
+        "Cosmo the Comet",
+        "Why Planets Float",
+        "Kids Science Shorts",
+        "Children Entertainment"
       ],
       "script": [
         {
           "scene": 1,
-          "narration": "Pip was the smallest caterpillar in the garden, until he took a cozy nap!",
-          "badge": "THE TINY CATERPILLAR W",
+          "narration": "Meet Cosmo, a tiny glowing comet who wondered why planets float in space!",
+          "badge": "COSMO SPACE",
           "world": "space",
           "motion": "bounce"
         },
         {
           "scene": 2,
-          "narration": "Let's zoom in and explore kids nature in awesome 3D!",
-          "badge": "LET'S EXPLORE!",
-          "world": "nature",
+          "narration": "He zoomed past the Moon and asked Earth, why don't you fall down?",
+          "badge": "WHY PLANETS FLOAT",
+          "world": "space",
           "motion": "orbit"
         },
         {
           "scene": 3,
-          "narration": "Colorful 3D metamorphosis story celebrating patience and growth.",
-          "badge": "AMAZING FACT",
-          "world": "rainbow",
+          "narration": "Earth smiled! An invisible hug called gravity pulls from the bright Sun.",
+          "badge": "GRAVITY'S HUG",
+          "world": "space",
           "motion": "zoom_in"
         },
         {
           "scene": 4,
-          "narration": "Every tiny detail works together like magic in our big bright world!",
-          "badge": "HOW IT WORKS",
-          "world": "ocean",
+          "narration": "Because planets zoom sideways super fast, gravity bends them in a circle!",
+          "badge": "SATURN RINGS",
+          "world": "space",
           "motion": "orbit"
         },
         {
           "scene": 5,
-          "narration": "Now you know the cool secret behind this amazing wonder!",
-          "badge": "NOW YOU KNOW!",
-          "world": "robot",
+          "narration": "So they never crash and never float away. They just dance forever!",
+          "badge": "SOLAR DANCE",
+          "world": "space",
           "motion": "bounce"
         },
         {
           "scene": 6,
-          "narration": "Follow for a brand new 3D kids adventure every single day!",
-          "badge": "FOLLOW FOR MORE!",
+          "narration": "Look up tonight and wave to Cosmo! Follow for more space adventures!",
+          "badge": "SEE YOU IN SPACE!",
           "world": "space",
           "motion": "zoom_in"
         }
@@ -104,46 +128,46 @@
   ],
   "logs": [
     {
-      "ts": "2026-12-25 16:41:30",
+      "ts": "2026-12-26 16:30:23",
       "stage": "AI_TOPICS",
       "status": "OK",
       "message": "Generating 10 unique Kids Trending ideas via Gemini AI Studio..."
     },
     {
-      "ts": "2026-12-25 16:41:30",
+      "ts": "2026-12-26 16:30:23",
       "stage": "TOPICS",
       "status": "OK",
       "message": "GEMINI_API_KEY not set or unavailable; using local Top 10 Kids fallback..."
     },
     {
-      "ts": "2026-12-25 16:41:30",
+      "ts": "2026-12-26 16:30:23",
       "stage": "TOPICS",
       "status": "OK",
-      "message": "Selected #1: The Tiny Caterpillar Who Dreamed of Touching the Clouds (score 88.68)"
+      "message": "Selected #1: Cosmo the Little Comet: Why Planets Don't Fall Down (score 96.42)"
     },
     {
-      "ts": "2026-12-25 16:41:30",
+      "ts": "2026-12-26 16:30:23",
       "stage": "REEL",
       "status": "OK",
-      "message": "Building fast-paced 3D Kids Reel in 25-12-26-16-41-30/..."
+      "message": "Building fast-paced 3D Kids Reel in 26-12-26-16-30-23/..."
     },
     {
-      "ts": "2026-12-25 16:42:34",
+      "ts": "2026-12-26 16:31:24",
       "stage": "REEL",
       "status": "OK",
-      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/25-12-26-16-41-30/kids_butterfly_wings_short.mp4 (25.7s, 771 frames @ 30fps)"
+      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/26-12-26-16-30-23/kids_cosmo_planet_bounce_short.mp4 (27.12s, 814 frames @ 30fps)"
     },
     {
-      "ts": "2026-12-25 16:42:34",
+      "ts": "2026-12-26 16:31:24",
       "stage": "CLEANUP",
       "status": "OK",
-      "message": "Deleted previous episode folder(s): 24-12-26-16-48-27"
+      "message": "Deleted previous episode folder(s): 25-12-26-16-41-30"
     },
     {
-      "ts": "2026-12-25 16:42:34",
+      "ts": "2026-12-26 16:31:24",
       "stage": "PIPELINE",
       "status": "OK",
-      "message": "Completed 25-12-26-16-41-30/ (25.7s) in 64.15s."
+      "message": "Completed 26-12-26-16-30-23/ (27.12s) in 60.6s."
     }
   ]
 }

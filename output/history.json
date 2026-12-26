@@ -1,15 +1,6 @@
 {
   "used_ids": [
-    "kids_bee_dance",
-    "kids_butterfly_wings",
-    "kids_cosmo_planet_bounce",
-    "kids_dino_lost_roar",
-    "kids_gravity_apples",
-    "kids_ocean_glow",
-    "kids_rainbow_drop",
-    "kids_robot_manners",
-    "kids_sleepy_moon",
-    "kids_volcano_fizz"
+    "kids_cosmo_planet_bounce"
   ],
   "used_titles": [
     "Bloop the Baby Triceratops Who Found His Friendly Roar",
@@ -30,9 +21,10 @@
     "Why Honeybees Do a Secret Wiggle Dance for Their Friends",
     "Why Don't People on the Bottom of Earth Fall Into Space?",
     "Beep-Boop the Clumsy Robot Learns to Share Toys",
-    "The Tiny Caterpillar Who Dreamed of Touching the Clouds"
+    "The Tiny Caterpillar Who Dreamed of Touching the Clouds",
+    "Cosmo the Little Comet: Why Planets Don't Fall Down"
   ],
-  "episode": 20,
-  "last_folder": "25-12-26-16-41-30",
-  "last_run": "2026-12-25"
+  "episode": 21,
+  "last_folder": "26-12-26-16-30-23",
+  "last_run": "2026-12-26"
 }
