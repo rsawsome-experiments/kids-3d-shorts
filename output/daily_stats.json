@@ -1,79 +1,79 @@
 {
-  "last_run": "2026-12-28 16:47:12 IST",
-  "elapsed_seconds": 43.96,
+  "last_run": "2026-12-29 16:49:19 IST",
+  "elapsed_seconds": 46.36,
   "daily_target_reels": 1,
   "reels_produced_today": 1,
-  "episode": "28-12-26-16-47-12",
-  "total_frames_rendered": 745,
+  "episode": "29-12-26-16-49-19",
+  "total_frames_rendered": 797,
   "resolution": "1080x1920",
   "fps": 30,
-  "duration_each_sec": 24.82,
+  "duration_each_sec": 26.57,
   "cost_usd": 0.0,
   "reels": [
     {
-      "reel_name": "kids_rainbow_drop",
-      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/28-12-26-16-47-12/kids_rainbow_drop_short.mp4",
-      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/28-12-26-16-47-12/inspect_kids_rainbow_drop_grid.png",
-      "duration_sec": 24.82,
+      "reel_name": "kids_ocean_glow",
+      "video_file": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/29-12-26-16-49-19/kids_ocean_glow_short.mp4",
+      "inspect_grid": "/home/runner/work/kids-3d-shorts/kids-3d-shorts/29-12-26-16-49-19/inspect_kids_ocean_glow_grid.png",
+      "duration_sec": 26.57,
       "fps": 30,
       "resolution": "1080x1920",
-      "total_frames": 745,
+      "total_frames": 797,
       "topic": {
-        "id": "kids_rainbow_drop",
+        "id": "kids_ocean_glow",
         "category": "kids",
-        "sub_niche": "Kids Nature Magic",
-        "title": "How One Raindrop Paints a Giant Rainbow in the Sky",
-        "hook": "Ever wondered where a rainbow hides before the sun comes out?",
-        "angle": "A cheerful water droplet bounces through sunlight like a crystal prism.",
-        "hook_score": 94,
-        "curiosity_score": 94,
+        "sub_niche": "Kids Ocean Adventure",
+        "title": "Sparkle the Baby Octopus and the Glowing Deep-Sea Party",
+        "hook": "Way down where sunlight never reaches, ocean creatures carry their own flashlights!",
+        "angle": "Bioluminescent underwater 3D adventure with friendly sea creatures.",
+        "hook_score": 92,
+        "curiosity_score": 93,
         "visual_3d_score": 94,
-        "retention_score": 93,
+        "retention_score": 91,
         "rpm_score": 86,
-        "total_score": 93.02,
+        "total_score": 91.88,
         "hashtags": [
-          "#Rainbow",
-          "#KidsScience",
-          "#NatureForKids",
+          "#OceanForKids",
+          "#Bioluminescence",
+          "#KidsShorts",
           "#Shorts"
         ],
         "tags": [
-          "How Rainbows Form",
-          "Kids Science",
-          "Colorful Animation"
+          "Deep Sea Animals",
+          "Kids Ocean Story",
+          "Glowing Fish"
         ]
       },
-      "youtube_title": "How One Raindrop Paints a Giant Rainbow in the Sky #Shorts",
-      "youtube_description": "Ever wondered where a rainbow hides before the sun comes out?\n\nA cheerful water droplet bounces through sunlight like a crystal prism.\n\n#Rainbow #KidsScience #NatureForKids #Shorts",
+      "youtube_title": "Sparkle the Baby Octopus and the Glowing Deep-Sea Party #Shorts",
+      "youtube_description": "Way down where sunlight never reaches, ocean creatures carry their own flashlights!\n\nBioluminescent underwater 3D adventure with friendly sea creatures.\n\n#OceanForKids #Bioluminescence #KidsShorts #Shorts",
       "hashtags": [
-        "#Rainbow",
-        "#KidsScience",
-        "#NatureForKids",
+        "#OceanForKids",
+        "#Bioluminescence",
+        "#KidsShorts",
         "#Shorts"
       ],
       "tags": [
-        "How Rainbows Form",
-        "Kids Science",
-        "Colorful Animation"
+        "Deep Sea Animals",
+        "Kids Ocean Story",
+        "Glowing Fish"
       ],
       "script": [
         {
           "scene": 1,
-          "narration": "Ever wondered where a rainbow hides before the sun comes out?",
-          "badge": "HOW ONE RAINDROP PAINT",
+          "narration": "Way down where sunlight never reaches, ocean creatures carry their own flashlights!",
+          "badge": "SPARKLE THE BABY OCTOP",
           "world": "space",
           "motion": "bounce"
         },
         {
           "scene": 2,
-          "narration": "Let's zoom in and explore kids nature magic in awesome 3D!",
+          "narration": "Let's zoom in and explore kids ocean adventure in awesome 3D!",
           "badge": "LET'S EXPLORE!",
           "world": "nature",
           "motion": "orbit"
         },
         {
           "scene": 3,
-          "narration": "A cheerful water droplet bounces through sunlight like a crystal prism.",
+          "narration": "Bioluminescent underwater 3D adventure with friendly sea creatures.",
           "badge": "AMAZING FACT",
           "world": "rainbow",
           "motion": "zoom_in"
@@ -104,46 +104,46 @@
   ],
   "logs": [
     {
-      "ts": "2026-12-28 16:47:12",
+      "ts": "2026-12-29 16:49:19",
       "stage": "AI_TOPICS",
       "status": "OK",
       "message": "Generating 10 unique Kids Trending ideas via Gemini AI Studio..."
     },
     {
-      "ts": "2026-12-28 16:47:12",
+      "ts": "2026-12-29 16:49:19",
       "stage": "TOPICS",
       "status": "OK",
       "message": "GEMINI_API_KEY not set or unavailable; using local Top 10 Kids fallback..."
     },
     {
-      "ts": "2026-12-28 16:47:12",
+      "ts": "2026-12-29 16:49:19",
       "stage": "TOPICS",
       "status": "OK",
-      "message": "Selected #1: How One Raindrop Paints a Giant Rainbow in the Sky (score 93.02)"
+      "message": "Selected #1: Sparkle the Baby Octopus and the Glowing Deep-Sea Party (score 91.88)"
     },
     {
-      "ts": "2026-12-28 16:47:12",
+      "ts": "2026-12-29 16:49:19",
       "stage": "REEL",
       "status": "OK",
-      "message": "Building fast-paced 3D Kids Reel in 28-12-26-16-47-12/..."
+      "message": "Building fast-paced 3D Kids Reel in 29-12-26-16-49-19/..."
     },
     {
-      "ts": "2026-12-28 16:47:56",
+      "ts": "2026-12-29 16:50:05",
       "stage": "REEL",
       "status": "OK",
-      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/28-12-26-16-47-12/kids_rainbow_drop_short.mp4 (24.82s, 745 frames @ 30fps)"
+      "message": "Rendered /home/runner/work/kids-3d-shorts/kids-3d-shorts/29-12-26-16-49-19/kids_ocean_glow_short.mp4 (26.57s, 797 frames @ 30fps)"
     },
     {
-      "ts": "2026-12-28 16:47:56",
+      "ts": "2026-12-29 16:50:05",
       "stage": "CLEANUP",
       "status": "OK",
-      "message": "Deleted previous episode folder(s): 27-12-26-16-30-43"
+      "message": "Deleted previous episode folder(s): 28-12-26-16-47-12"
     },
     {
-      "ts": "2026-12-28 16:47:56",
+      "ts": "2026-12-29 16:50:05",
       "stage": "PIPELINE",
       "status": "OK",
-      "message": "Completed 28-12-26-16-47-12/ (24.82s) in 43.96s."
+      "message": "Completed 29-12-26-16-49-19/ (26.57s) in 46.36s."
     }
   ]
 }
